@@ -1,0 +1,53 @@
+.main {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    max-width: 700px;
+    margin: 0 auto 40px;
+}
+
+.main-img {
+    width: 170px;
+    height: 240px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.main-content {
+    max-width: 450px;
+}
+
+.location {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 8px;
+}
+
+.location img {
+    width: 10px;
+}
+
+.location-name {
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.location a {
+    color: grey;
+    font-size: 0.9rem;
+}
+
+.main h2 {
+    margin-bottom: 15px;
+}
+
+.date {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.description {
+    line-height: 1.5;
+}
